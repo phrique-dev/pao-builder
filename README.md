@@ -79,3 +79,10 @@ Pão uses `json` files for make configurations. Like this:
   "dependencies": [] // still in development
 }
 ```
+
+## Compilers Supported
+| compiler | is supported |
+|----------|--------------|
+| `MSVC`   | supported    |
+| `GCC`    | not yet      |
+| `CLANG`  | not yet      |
