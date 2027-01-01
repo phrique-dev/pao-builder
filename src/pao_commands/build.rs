@@ -21,7 +21,7 @@ pub struct BuildArgs {
 pub fn run(args: &BuildArgs) -> Result<(), Error> {
     if args.detect_compiler {
         get_compilers()?
-    } else if args.release {
+    } else if args.release && !args.quiet {
         println!("Build on release profile...");
     }
 

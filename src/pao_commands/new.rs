@@ -37,7 +37,7 @@ impl ProjectConfig {
             lib: args.lib,
             default_language: if args.c_project { String::from("C") } else { String::from("C++") },
             std_cpp: get_cpp_version(args).unwrap_or(20),
-            std_c: get_c_version(args).unwrap_or(99),
+            std_c: get_c_version(args).unwrap_or(17),
             prefer_compiler: String::from(if cfg!(target_os = "windows") { "MSVC" } else { "GCC" }),
             dependencies: Vec::new()
         }
@@ -45,7 +45,7 @@ impl ProjectConfig {
 }
 
 fn get_c_version(a: &NewArgs) -> Result<u32, Error> {
-    let default_arg = String::from("stdc=99");
+    let default_arg = String::from("stdc=17");
     let mut stdc = a.cpp_standard.as_ref();
     if stdc.is_some() && !stdc.unwrap().contains("stdc=") {
         return Err(Error::new(ErrorKind::InvalidInput, "Invalid argument"))
