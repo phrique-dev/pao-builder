@@ -46,8 +46,8 @@ pao run
 
 | `run` args          | output                    |
 |---------------------|---------------------------|
-| `-r` or `--release` | set a release compilation |
-| `-q` or `--quiet`   | set quiet mode            |
+| `-r` or `--release` | runs on release mode      |
+| `-q` or `--quiet`   | runs on quient mode       |
 
 ## Pão project structure
 Pão use this project structure to work, do not change this.
@@ -74,9 +74,10 @@ Pão uses `json` files for make configurations. Like this:
   "lib": false,
   "default_language": "C++",
   "std_cpp": 20,
-  "std_c": 99,
+  "std_c": 17,
   "prefer_compiler": "GCC",
-  "dependencies": [] // still in development
+  // still in development
+  "dependencies": []
 }
 ```
 
